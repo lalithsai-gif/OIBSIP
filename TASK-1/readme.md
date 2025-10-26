@@ -20,9 +20,9 @@ Dataset:
 - Contains 150 samples with 5 columns: Id, SepalLengthCm, SepalWidthCm, PetalLengthCm, PetalWidthCm, Species
 
 Exploratory Data Analysis (EDA):
-📊 Pairplot
+Pairplot
 Visualizes pairwise relationships between features, colored by species. Helps identify separability between classes.
-🔥 Correlation Heatmap
+Correlation Heatmap
 Shows correlation between features. Petal length and petal width are highly correlated, indicating strong predictive power.
 
 Data Preprocessing:
@@ -35,34 +35,33 @@ Train-Test Split:
 
 Model Training & Comparison:
 Trained four classification models:
-- 🌲 Random Forest
-- 🧠 Support Vector Machine (SVM)
-- 🏃 K-Nearest Neighbors (KNN)
-- 📈 Logistic Regression
+-  Random Forest
+-  Support Vector Machine (SVM)
+-  K-Nearest Neighbors (KNN)
+-  Logistic Regression
 
 
 Final Evaluation: Random Forest
 Chosen as the best model due to perfect accuracy and interpretability.
-📌 Metrics:
+Metrics:
 - Accuracy Score
 - Classification Report (Precision, Recall, F1-score)
 - Confusion Matrix (Visualized with heatmap)
-📊 Feature Importance
+Feature Importance:
 Bar plot showing which features contributed most to the model's decisions.
 
- Cross-Validation:
+Cross-Validation:
 Performed 5-fold cross-validation to ensure model generalization.
 Cross-Validation Accuracy: XX.XX% (+/- YY.YY%)
 
 
-
- Visualizations:
+Visualizations:
 - Pairplot of features
 - Correlation heatmap
 - Confusion matrix
 - Feature importance bar chart
 
- How to Run:
+How to Run:
 - Clone the repository:
 given git clone link
 cd iris-flower-classification
@@ -72,10 +71,8 @@ pip install pandas seaborn matplotlib scikit-learn
 python iris_classification.py
 
 
-
-🙌 Acknowledgements
-- Thanks to my internship mentor and team for guidance.
+Acknowledgements
+- Thanks to my internship for oasis infobyte.
 - Dataset from UCI ML Repository
 - Libraries: Scikit-learn, Seaborn, Matplotlib, Pandas
-
-Let me know if you'd like help formatting this directly into your GitHub repo or adding badges, screenshots, or a license section!
+  
